@@ -5,6 +5,7 @@
     "dev": "npm --prefix ajio_clone run dev",
     "build": "npm --prefix ajio_clone run build",
     "lint": "npm --prefix ajio_clone run lint",
-    "preview": "npm --prefix ajio_clone run preview"
+    "preview": "npm --prefix ajio_clone run preview",
+    "postinstall": "npm --prefix ajio_clone install"
   }
 }
